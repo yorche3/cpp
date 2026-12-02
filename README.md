@@ -9,7 +9,7 @@ Proyectos en **C++** (C++11 o superior), compilados con **G++** para programas s
 | Módulo | Descripción |
 |--------|-------------|
 | [`core/foundations/`](core/foundations/) | **Fase 0 — Fundamentos**: `hello_world`, `hello_user`, `calculator`, `numbers` |
-| [`core/algorithms/`](core/algorithms/) | **Fase 1 — Algoritmos Puros**: `naive_sort`, `data_structures_basics`, `data_structures_advanced` |
+| [`core/algorithms/`](core/algorithms/) | **Fase 1 — Algoritmos Puros**: `naive_sort`, `data_structures_basics`, `data_structures_advanced`, `efficient_sort` |
 
 ---
 
@@ -42,6 +42,10 @@ bazelisk test //...
 
 # Data Structures Advanced Tests
 cd core/algorithms/data_structures_advanced
+bazelisk test //...
+
+# Efficient Sort Tests
+cd core/algorithms/efficient_sort
 bazelisk test //...
 ```
 
