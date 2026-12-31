@@ -148,13 +148,13 @@ Sequence* counting_sort(Sequence* arr) {
     std::vector<std::size_t> counts(static_cast<std::size_t>(max_value) + 1, 0);
     Sequence output(n);
     for (std::size_t i = 0; i < n; ++i) {
-        ++counts[(*arr)[i]];
+        ++counts[static_cast<std::size_t>((*arr)[i])];
     }
     for (std::size_t i = 1; i < counts.size(); ++i) {
         counts[i] += counts[i - 1];
     }
     for (std::size_t i = n; i-- > 0;) {
-        output[--counts[(*arr)[i]]] = (*arr)[i];
+        output[--counts[static_cast<std::size_t>((*arr)[i])]] = (*arr)[i];
     }
     for (std::size_t i = 0; i < n; ++i) {
         (*arr)[i] = output[i];
@@ -171,14 +171,14 @@ namespace {
 void counting_sort_by_digit(Sequence& arr, int exp) {
     std::vector<std::size_t> counts(10, 0);
     for (std::size_t i = 0; i < arr.size(); ++i) {
-        ++counts[(arr[i] / exp) % 10];
+        ++counts[static_cast<std::size_t>((arr[i] / exp) % 10)];
     }
     for (std::size_t i = 1; i < counts.size(); ++i) {
         counts[i] += counts[i - 1];
     }
     Sequence output(arr.size());
     for (std::size_t i = arr.size(); i-- > 0;) {
-        output[--counts[(arr[i] / exp) % 10]] = arr[i];
+        output[--counts[static_cast<std::size_t>((arr[i] / exp) % 10)]] = arr[i];
     }
     for (std::size_t i = 0; i < arr.size(); ++i) {
         arr[i] = output[i];
