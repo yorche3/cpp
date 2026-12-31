@@ -12,6 +12,7 @@ Implementación de la fase [Algorithms Pure](https://yorche3.github.io/programmi
 | [`data_structures_basics/`](data_structures_basics/) | ✅ | **Estructuras de datos básicas**: `Node`, `LinkedList`, `Stack`, `Queue`. / **Basic data structures**: `Node`, `LinkedList`, `Stack`, `Queue`. |
 | [`data_structures_advanced/`](data_structures_advanced/) | ✅ | **Estructuras de datos avanzadas**: `BinaryTree` (ABB), `Graph` (Grafo dirigido). / **Advanced data structures**: `BinaryTree` (BST), `Graph` (Directed graph). |
 | [`efficient_sort/`](efficient_sort/) | ✅ | **Ordenamiento eficiente** ($O(n \log n)$): `quick_sort`, `merge_sort`, `heap_sort`, `red_black_tree_sort`. / **Efficient sorting** ($O(n \log n)$): `quick_sort`, `merge_sort`, `heap_sort`, `red_black_tree_sort`. |
+| [`distributed_sort/`](distributed_sort/) | ✅ | **Ordenamiento distribuido** (enteros no negativos): `counting_sort`, `radix_sort`, `bucket_sort`, `shell_sort`. / **Distributed sorting** (non-negative integers): `counting_sort`, `radix_sort`, `bucket_sort`, `shell_sort`. |
 
 ---
 
@@ -34,6 +35,10 @@ bazelisk test //...
 
 # Efficient Sort
 cd cpp/core/algorithms/efficient_sort
+bazelisk test //...
+
+# Distributed Sort
+cd cpp/core/algorithms/distributed_sort
 bazelisk test //...
 ```
 
